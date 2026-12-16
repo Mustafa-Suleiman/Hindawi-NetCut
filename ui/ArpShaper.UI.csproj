@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>HindawiNetCut</AssemblyName>
+    <RootNamespace>ArpShaper.UI</RootNamespace>
+    <Version>1.5.0</Version>
+    <Product>Hindawi NetCut</Product>
+    <Company>Hindawi</Company>
+    <AssemblyTitle>Hindawi NetCut</AssemblyTitle>
+    <Description>Shape LAN bandwidth, identify devices and test game-region ping</Description>
+    <Copyright>Copyright © Hindawi</Copyright>
+    <ApplicationIcon>..\app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
+    <ApplicationVisualStyles>true</ApplicationVisualStyles>
+    <ApplicationUseCompatibleTextRendering>false</ApplicationUseCompatibleTextRendering>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ArpShaper.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\native\**\*" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Link="%(Filename)%(Extension)" />
+    <None Include="..\INSTALL.md;..\README.md;..\THIRD-PARTY-NOTICES.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Link="%(Filename)%(Extension)" />
+  </ItemGroup>
+
+</Project>

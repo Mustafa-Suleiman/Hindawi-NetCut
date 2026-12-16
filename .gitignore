@@ -1,0 +1,17 @@
+# Build output
+bin/
+obj/
+tests/**/bin/
+tests/**/obj/
+ui/bin/
+ui/obj/
+
+# Local publish / archives
+dist/
+dist.rar
+artifacts/
+
+# IDE / user files
+.vs/
+*.user
+*.suo

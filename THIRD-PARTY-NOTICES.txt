@@ -1,0 +1,17 @@
+Third-party components bundled with arpshaper
+=============================================
+
+WinDivert 2.2.2 (WinDivert.dll, WinDivert64.sys)
+  Copyright (C) Basil L. C. Smith
+  Dual-licensed: LGPLv3 or GPLv2. This distribution bundles the unmodified
+  binaries from the official release:
+  https://github.com/basil00/Divert/releases/tag/v2.2.2
+  Source: https://github.com/basil00/Divert/tree/v2.2.2
+
+SharpPcap 6.3.1 (SharpPcap.dll)
+  MIT license, https://github.com/dotnet/Toolkit
+
+PacketDotNet 1.4.8 (PacketDotNet.dll, pulled in by SharpPcap)
+  LGPLv3, https://github.com/dotnet/Toolkit
+
+Npcap is NOT bundled; install it separately from https://npcap.com/.
