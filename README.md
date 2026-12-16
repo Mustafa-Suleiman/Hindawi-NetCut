@@ -4,8 +4,12 @@ Shape the internet speed of other devices on your home LAN, right from your
 Windows PC. No router login, no app on the phone. Hindawi NetCut also names and
 types the devices on your network and ranks game-server ping by region.
 
-> New to the project? Follow [INSTALL.md](INSTALL.md) first. It covers Npcap and
-> running the app.
+## Download
+
+Grab the ready-to-run Windows build from the
+[Releases page](https://github.com/Mustafa-Suleiman/Hindawi-NetCut/releases):
+download `HindawiNetCut-1.5.0-win-x64.zip`, extract it and keep its files
+together.
 
 ```
 target  ->  your PC (shaped)  ->  router  ->  internet
@@ -30,13 +34,17 @@ Both share the same core, so shaping behaves the same way.
 
 ## Quick start
 
-1. Double-click `HindawiNetCut.exe`. It asks Windows for administrator rights
+1. **Install Npcap once.** Download it from <https://npcap.com/#download> and
+   tick **"Install Npcap in WinPcap API-compatible Mode"**. Hindawi NetCut needs
+   Npcap to send and receive ARP frames; it is not bundled. WinDivert, which
+   shapes the traffic, is included in the release zip.
+2. Double-click `HindawiNetCut.exe`. It asks Windows for administrator rights
    by default; click **Yes** in the UAC prompt. (No right-click needed.)
-2. Pick your network adapter and click **Scan LAN**.
-3. Tick the devices you want to limit.
-4. Set **Download** and **Upload** in Mbit/s per device and click
+3. Pick your network adapter and click **Scan LAN**.
+4. Tick the devices you want to limit.
+5. Set **Download** and **Upload** in Mbit/s per device and click
    **Start shaping**.
-5. Click **Stop shaping** or close the window. The real ARP mappings are
+6. Click **Stop shaping** or close the window. The real ARP mappings are
    restored and internet is normal again.
 
 The gateway and this PC never appear in the list, so you cannot limit them by

@@ -1,10 +1,11 @@
 # Install on Windows
 
-## 1. Unzip
+## 1. Download and unzip
 
-Extract the published `dist\` folder somewhere short, for example
-`C:\tools\HindawiNetCut`. Keep the folder intact: the exes need the DLLs that
-sit next to them.
+Download `HindawiNetCut-1.5.0-win-x64.zip` from the
+[GitHub Releases page](https://github.com/Mustafa-Suleiman/Hindawi-NetCut/releases),
+then extract it somewhere short, for example `C:\tools\HindawiNetCut`. Keep the
+folder intact: the exes need the DLLs that sit next to them.
 
 ## 2. Install Npcap
 
